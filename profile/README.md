@@ -79,3 +79,8 @@ We say exactly what is proven and what is not. No inflated claims.
 ## Community rules
 
 Be kind, be specific, show code. Myanmar and English are both welcome everywhere.
+
+
+## Mega-7 update (2026-12-26)
+
+- **Mega-7 landed on hidecard/zepa master `369e736`** — parser diagnostics + next-19 registry/cache/examples/diagnostics/selfhost in one combined commit. Claimed Rust tests **426** (412 verified in CI #1287 Rust job); full-evidence CI dispatched on final head to verify — 426 not CI-verified yet, overall CI not claimed full-green. `self_hosted=false`.
