@@ -84,3 +84,14 @@ Be kind, be specific, show code. Myanmar and English are both welcome everywhere
 ## Mega-7 update (2026-12-26)
 
 - **Mega-7 landed on hidecard/zepa master `369e736`** — parser diagnostics + next-19 registry/cache/examples/diagnostics/selfhost in one combined commit. Claimed Rust tests **426** (412 verified in CI #1287 Rust job); full-evidence CI dispatched on final head to verify — 426 not CI-verified yet, overall CI not claimed full-green. `self_hosted=false`.
+
+## Current status (2026-12-27)
+
+Zepa is on the v2.13.0 release line. Master in [hidecard/zepa](https://github.com/hidecard/zepa) now includes the B4 seed-try fix + mega-8, mega-9 self-host M1, the while-else fixture fix, and the seed CLI usage fix. Honest CI status: the last fully green scheduled run was #1303 (2026-12-26), which predates those changes; runs #1305-#1308 did not pass, so the newer test claims are not yet CI-verified. B4 certification remains the acceptance contract earned under the former Zap name; post-rename evidence is being re-earned in CI.
+
+## Community, contributors and support
+
+- **Roadmap:** [Discussion #28](https://github.com/hidecard/zepa/discussions/28)
+- **Contributors:** 8 listed for hidecard/zepa — see [CONTRIBUTORS.md](https://github.com/hidecard/zepa/blob/master/CONTRIBUTORS.md)
+- **Support:** [SUPPORT.md](https://github.com/hidecard/zepa/blob/master/SUPPORT.md) · **Contributing:** [CONTRIBUTING.md](https://github.com/hidecard/zepa/blob/master/CONTRIBUTING.md) · **Code of conduct:** [CODE_OF_CONDUCT.md](https://github.com/hidecard/zepa/blob/master/CODE_OF_CONDUCT.md)
+- **Funding:** GitHub Sponsors profiles `ZepaLang-Dev` and `hidecard` are listed in [.github/FUNDING.yml](https://github.com/hidecard/zepa/blob/master/.github/FUNDING.yml); sponsorship approval may still be pending review.
