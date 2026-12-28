@@ -11,10 +11,10 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | I want to… | Go to |
 |---|---|
 | Learn Zepa step by step (EN/MM lessons) | [ZEPA-Docs](https://github.com/ZepaLang-Dev/Zepa-Docs) |
-| Try Zepa in browser (playground/templates/registry — 18 examples, 19 registry packages, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
+| Try Zepa in browser (playground/templates/registry — 18 examples, 55 registry packages, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
-| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (10 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
+| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (55 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Get Zepa support in VS Code | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
@@ -48,9 +48,9 @@ fn main():
   `zepa-sdk`, Go module `github.com/ZepaLang-Dev/zepa-sdk-go`. They wrap
   the `zepa` CLI and do not bundle the binary; install Zepa v2.13.0 first.
 
-- **Package registry live (2026-12-26)** — static index at
+- **Package registry live (2026-12-28, 55 packages, validate registry CI green)** — static index at
   https://zepalang-dev.github.io/zepa-packages/index.json
-  with 10 official live packages `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (10 live packages) (zero
+  with 55 official live packages (validate registry CI green; listing does not mean every package is feature-complete) `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0 (55 live packages) (zero
   permissions, zero dependencies, SHA-256-checksummed; validate workflow
   green). Index is checksum-verified; maintainer signing
   (`index.json.asc`) is pending, so signature verification is not claimed.
