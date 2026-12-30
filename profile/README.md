@@ -11,12 +11,12 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | I want to… | Go to |
 |---|---|
 | Learn Zepa step by step (EN/MM lessons) | [ZEPA-Docs](https://github.com/ZepaLang-Dev/Zepa-Docs) |
-| Try Zepa in browser (playground/templates/registry — 18 examples, 79 registry packages, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly (WASM compiler), subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
+| Try Zepa in browser (playground/templates/registry — 88 mirror entries, 79 registry packages, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly, WASM pinned to v2.14.0, subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
 | Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`time`/`validation` 0.1.0, `web` 0.2.0 (79 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
-| Get Zepa support in VS Code | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
+| Get Zepa support in VS Code (Marketplace v0.3.0; v0.3.1 in repo, pending publish) | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
 
 ## Hello, Zepa
@@ -46,7 +46,7 @@ fn main():
 
 - **SDKs v0.2.0 live** — npm `@zepalang/sdk`, PyPI `zepa-sdk`, crates.io
   `zepa-sdk`, Go module `github.com/ZepaLang-Dev/zepa-sdk-go`. They wrap
-  the `zepa` CLI and do not bundle the binary; install Zepa v2.14.0 first.
+- **SDKs v0.2.0 live** — npm `@zepalang/sdk`, PyPI `zepa-sdk`, crates.io `zepa-sdk`, Go module `github.com/ZepaLang-Dev/zepa-sdk-go`. They wrap the `zepa` CLI and do not bundle the binary; install Zepa v2.14.0 first. **SDKs v0.3.0 are in the repo, not yet published** to npm/PyPI/crates.io/Go proxy.
 
 - **Package registry live (2026-12-28, 79 packages, validate registry CI green)** — static index at
   https://zepalang-dev.github.io/zepa-packages/index.json
@@ -83,11 +83,8 @@ Be kind, be specific, show code. Myanmar and English are both welcome everywhere
 
 ## Mega-7 update (2026-12-26)
 
-- **Mega-7 landed on hidecard/zepa master `369e736`** — parser diagnostics + next-19 registry/cache/examples/diagnostics/selfhost in one combined commit. Claimed Rust tests **426** (412 verified in CI #1287 Rust job); full-evidence CI dispatched on final head to verify — 426 not CI-verified yet, overall CI not claimed full-green. `self_hosted=false`.
-
 ## Current status (2026-12-30)
-
-Zepa is on the v2.14.0 release line (Latest, Linux + Windows; macOS pending, B4 partial). `http_serve` is on `master` for v2.15, not in v2.14.0. Master in [hidecard/zepa](https://github.com/hidecard/zepa) now includes the B4 seed-try fix + mega-8, mega-9 self-host M1, the while-else fixture fix, and the seed CLI usage fix. Honest CI status: the last fully green scheduled run was #1303 (2026-12-26), which predates those changes; runs #1305-#1308 did not pass, so the newer test claims are not yet CI-verified. B4 certification remains the acceptance contract earned under the former Zap name; post-rename evidence is being re-earned in CI.
+Zepa v2.14.0 is Latest (Linux + Windows archives with per-archive `.sha256`; macOS archive, signatures and release manifest pending). B4 evidence is partial: Linux+Windows CI #1396 (and #1401/#1402/#1404) 22/22; last full 3-platform evidence is CI #1303 on `6a471fa`; `self_hosted=false`. `http_serve` is on `master` for v2.15 and is not in v2.14.0. Registry: 79 live packages, `web` 0.2.0. Studio: 88 mirror entries, WASM pinned v2.14.0. VS Code extension: Marketplace v0.3.0, v0.3.1 in repo. SDKs: v0.2.0 published, v0.3.0 in repo.
 
 ## Community, contributors and support
 
