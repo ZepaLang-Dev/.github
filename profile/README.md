@@ -18,6 +18,7 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Get Zepa support in VS Code (Marketplace v0.3.0; v0.3.1 in repo, pending publish) | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
+| Teach your AI agent real Zepa — Agent Skills + MCP server for Claude Code, Codex and Cursor | [zepa-skills](https://github.com/ZepaLang-Dev/zepa-skills) |
 
 ## Hello, Zepa
 
