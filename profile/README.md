@@ -6,19 +6,19 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 
 > မြန်မာလို: Zepa သည် AI agent နှင့် backend application များကို ရိုးရိုးရှင်းရှင်း ရေးသား၊ စစ်ဆေး၊ လုံခြုံစွာ run ပြီး native binary အဖြစ် ထုတ်နိုင်ရန် ဖန်တီးထားသော language ဖြစ်သည်။
 >
-> အခြေအနေ (2026-12-31): v2.14.0 Latest (Linux + Windows, macOS ကျန်), registry package 79 ခု live (`web` 0.2.0), `http_serve` က master တွင် v2.15 အတွက် (v2.14 တွင်မပါ), Studio 88 entries / WASM v2.14.0, zepa-skills v0.2.0 (Agent Skills + MCP 9 tools).
+> အခြေအနေ (2026-12-31): v2.14.0 Latest (Linux + Windows, macOS ကျန်), registry package 79 ခု live (`web` 0.3.0, `auth` 0.2.0), `http_serve` က master တွင် v2.15 အတွက် (v2.14 တွင်မပါ), Studio 88 registry entries (79 packages, `web` 0.3.0, `auth` 0.2.0), 18 examples / WASM v2.14.0, zepa-skills v0.2.0 (Agent Skills + MCP 9 tools).
 
 ## Start here
 
 | I want to… | Go to |
 |---|---|
 | Learn Zepa step by step (EN/MM lessons) | [Zepa-Docs live](https://zepalang-dev.github.io/Zepa-Docs/) ([repo](https://github.com/ZepaLang-Dev/Zepa-Docs)) |
-| Try Zepa in browser (playground/templates/registry — 88 mirror entries, 79 registry packages, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly, WASM pinned to v2.14.0, subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
+| Try Zepa in browser (playground/templates/registry — 88 registry entries (79 packages, `web` 0.3.0, `auth` 0.2.0), 18 examples, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly, WASM pinned to v2.14.0, subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
 | Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`datetime`/`validate` 0.1.0, `web` 0.2.0 (79 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
-| Build a web app with Zepa Web (Shape/Action/Screen, web 0.2.0 live; http_serve on master for v2.15) | [zepa-web](https://github.com/ZepaLang-Dev/zepa-web) · [web docs EN/MM](https://zepalang-dev.github.io/zepa-web-docs/site/) ([repo](https://github.com/ZepaLang-Dev/zepa-web-docs)) |
+| Build a web app with Zepa Web (Shape/Action/Screen, web 0.3.0 live; http_serve on master for v2.15) | [zepa-web](https://github.com/ZepaLang-Dev/zepa-web) · [web docs EN/MM](https://zepalang-dev.github.io/zepa-web-docs/site/) ([repo](https://github.com/ZepaLang-Dev/zepa-web-docs)) |
 | Use Zepa from Rust / Go / Python / JavaScript (SDKs v0.3.0 published) | [Rust](https://github.com/ZepaLang-Dev/zepa-sdk-rust) · [Go](https://github.com/ZepaLang-Dev/zepa-sdk-go) · [Python](https://github.com/ZepaLang-Dev/zepa-sdk-python) · [JavaScript](https://github.com/ZepaLang-Dev/zepa-sdk-js) |
 | Get Zepa support in VS Code (Marketplace v0.3.1) | [ZepaLang for VS Code (Marketplace)](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) ([repo](https://github.com/ZepaLang-Dev/zepa-vscode-extension)) |
 | Language source + releases | [hidecard/zepa](https://github.com/hidecard/zepa) |
