@@ -16,7 +16,7 @@ Zepa is a simple AI-native programming language for writing, checking, and safel
 | Try Zepa in browser (playground/templates/registry — 88 registry entries (79 packages, `web` 0.3.0, `auth` 0.2.0), 18 examples, install with `zepa add`; browser Playground runs the real Zepa evaluator compiled to WebAssembly, WASM pinned to v2.14.0, subset fallback if WASM fails to load) | [Zepa Studio](https://zepalang-dev.github.io/zepa-studio/) ([repo](https://github.com/ZepaLang-Dev/zepa-studio)) |
 | See real sample programs | [zepa-samples](https://github.com/ZepaLang-Dev/zepa-samples) |
 | Start an API project | [zepa-starter](https://github.com/ZepaLang-Dev/zepa-starter) |
-| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`datetime`/`validate` 0.1.0, `web` 0.2.0 (79 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
+| Find packages | [zepa-packages](https://github.com/ZepaLang-Dev/zepa-packages) — registry live: `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`datetime`/`validate` 0.1.0, `web` 0.3.0, `auth` 0.2.0 (79 live packages) ([index](https://zepalang-dev.github.io/zepa-packages/index.json)) |
 | Editor highlighting / grammar | [zepa-grammar](https://github.com/ZepaLang-Dev/zepa-grammar) |
 | Build a web app with Zepa Web (Shape/Action/Screen, web 0.3.0 live; http_serve on master for v2.15) | [zepa-web](https://github.com/ZepaLang-Dev/zepa-web) · [web docs EN/MM](https://zepalang-dev.github.io/zepa-web-docs/site/) ([repo](https://github.com/ZepaLang-Dev/zepa-web-docs)) |
 | Use Zepa from Rust / Go / Python / JavaScript (SDKs v0.3.0 published) | [Rust](https://github.com/ZepaLang-Dev/zepa-sdk-rust) · [Go](https://github.com/ZepaLang-Dev/zepa-sdk-go) · [Python](https://github.com/ZepaLang-Dev/zepa-sdk-python) · [JavaScript](https://github.com/ZepaLang-Dev/zepa-sdk-js) |
@@ -53,7 +53,7 @@ fn main():
 
 - **Package registry live (2026-12-28, 79 packages, validate registry CI green)** — static index at
   https://zepalang-dev.github.io/zepa-packages/index.json
-  with 79 official live packages (validate registry CI green; listing does not mean every package is feature-complete) `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`datetime`/`validate` 0.1.0, `web` 0.2.0 (79 live packages) (zero
+  with 79 official live packages (validate registry CI green; listing does not mean every package is feature-complete) `test`/`json`/`log`/`sqlite`/`jwt`/`csv`/`http`/`math`/`datetime`/`validate` 0.1.0, `web` 0.3.0, `auth` 0.2.0 (79 live packages) (zero
   permissions, zero dependencies, SHA-256-checksummed; validate workflow
   green). Index is checksum-verified; maintainer signing
   (`index.json.asc`) is pending, so signature verification is not claimed.
@@ -87,7 +87,7 @@ Be kind, be specific, show code. Myanmar and English are both welcome everywhere
 ## Mega-7 update (2026-12-26)
 
 ## Current status (2026-12-31)
-Zepa v2.14.0 is Latest (Linux + Windows archives with per-archive `.sha256`; macOS archive, signatures and release manifest pending). B4 evidence is partial: Linux+Windows CI #1396 (and #1401/#1402/#1404) 22/22; last full 3-platform evidence is CI #1303 on `6a471fa`; `self_hosted=false`. `http_serve` is on `master` for v2.15 and is not in v2.14.0. Registry: 79 live packages, `web` 0.2.0. Studio: 88 mirror entries, WASM pinned v2.14.0. VS Code extension: Marketplace v0.3.1 live. SDKs: v0.3.0 published (npm, PyPI, crates.io, Go proxy). Zepa Skills + MCP: v0.2.0 Latest (4 agent skills, 9 MCP tools) at [zepa-skills](https://github.com/ZepaLang-Dev/zepa-skills).
+Zepa v2.14.0 is Latest (Linux + Windows archives with per-archive `.sha256`; macOS archive, signatures and release manifest pending). B4 evidence is partial: Linux+Windows CI #1396 (and #1401/#1402/#1404) 22/22; last full 3-platform evidence is CI #1303 on `6a471fa`; `self_hosted=false`. `http_serve` is on `master` for v2.15 and is not in v2.14.0. Registry: 79 live packages, `web` 0.3.0, `auth` 0.2.0. Studio: 88 registry entries (79 packages, `web` 0.3.0, `auth` 0.2.0), 18 examples, WASM pinned v2.14.0. VS Code extension: Marketplace v0.3.1 live. SDKs: v0.3.0 published (npm, PyPI, crates.io, Go proxy). Zepa Skills + MCP: v0.2.0 Latest (4 agent skills, 9 MCP tools) at [zepa-skills](https://github.com/ZepaLang-Dev/zepa-skills).
 
 ## Community, contributors and support
 
